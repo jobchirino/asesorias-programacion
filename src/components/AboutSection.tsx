@@ -29,7 +29,7 @@ export default function AboutSection() {
             </h2>
             <p className="text-slate-400 text-lg leading-relaxed mb-6">
               Entiendo la presión de la universidad. He estado ahí, y sé lo frustrante 
-              que es cuando los profes explican con tecnicismos que no ayudan a entender 
+              que es leer tecnicismos que no ayudan a entender 
               de verdad.
             </p>
             <p className="text-slate-400 text-lg leading-relaxed mb-6">

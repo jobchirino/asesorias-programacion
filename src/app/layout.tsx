@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Job - Tutoria y Asesoría en Programación',
-  description: 'Salva tu semestre con clases personalizadas de programación. JavaScript, PHP, Python, HTML y CSS.',
+  title: 'Job - Tutoría y Asesoría en Programación',
+  description: 'Salva tu trimestre con clases personalizadas de programación. JavaScript, PHP, Python, HTML y CSS.',
 }
 
 export default function RootLayout({

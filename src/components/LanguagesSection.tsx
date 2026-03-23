@@ -94,7 +94,7 @@ export default function LanguagesSection() {
             Domina los <span className="gradient-text">Lenguajes</span>
           </h2>
           <p className="text-slate-400 text-lg max-w-2xl mx-auto">
-            Estos son los pilares que necesitas para salvar tu semestre. 
+            Estos son los pilares que necesitas para salvar tu trimestre. 
             Cada uno con enfoque práctico y orientado a proyectos reales.
           </p>
         </motion.div>
